@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897100487164",
+    "project_id": "personal-digital-vault",
+    "storage_bucket": "personal-digital-vault.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897100487164:android:f3e4c3cc1d2b72d2c27a79",
+        "android_client_info": {
+          "package_name": "com.example.ui.vault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApM_vdLIGWKqe4SBDWTjvZDwst-cDCcjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

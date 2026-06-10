@@ -1,0 +1,6 @@
+{
+  "name": "Personal Digital Vault",
+  "description": "Secure premium digital vault, password manager, and personal accounts database with a cyber security neon futuristic theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
